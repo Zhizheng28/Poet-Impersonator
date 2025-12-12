@@ -1,0 +1,333 @@
+poet,poem_type,temperature,original_poem,generated_poem
+"Alfred, Lord Tennyson",short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","The memory of your name, my friend,Is sweet as summer-time again:It grows into my heart anewAnd blossoms into love of you."
+"Alfred, Lord Tennyson",short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","The magic word ""My love,"" first light and clear,
+Now softened to a whisper, ""my love,"" I hear.
+It wakes my dreaming spirit from his drift;
+He looks around, and says, ""Why, it is me, your life."""
+"Alfred, Lord Tennyson",long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","Behind that door lies a land          Where silence fills with sound once more,          And thought takes shape and color,          Slipping unspoken from my mind. It is a place between the days,          A silent realm of shadowy ways,          Where every fear and hope I hide          Awakens gently from its sleep."
+"Alfred, Lord Tennyson",long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","In a land lying 'twixt the days,          Where we wander and are lost no more,          There is silence that seems substance more; We walk shadows in a shadowed land. And our fears and hopes, they rise and pass,          As thick as leaves on an autumn wind;          They bloom in our hearts, and we bind them fast With garlands of solemnity. There our spirits walk by night and day,          No longer bound by eyes that see too much;          And our lives are but dreams that fall away, Unchanging as dreams in our sleep."
+Emily Dickinson,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name drifts softly through my mind,   A quiet echo, warm and kind. I hold the thought — and close my eyes —   Love blooms in silence, never dies."
+Emily Dickinson,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.",I felt my life put out a tickle –  ﻿Just now – against your Name –And wondered if it meant an embrace –  ﻿Just now – from you – in mine –I felt the thought put out an arm –  ﻿Just now – across the years –And wondered if it meant an intercourse –  ﻿Just now – between our faces –I felt my life put out a soul –  ﻿Just now – for you to hold –And wonder – if it meant you cared for me –  ﻿Just now – as much as ever –
+Emily Dickinson,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.",There is a World behind the Door —    Where Silence sounds like Something more —    Where Thoughts unspoken drift and bend —    And Memories — learn to Bloom again.    It is a Space between the Days —    A quiet Realm of Shadowed Ways —    Where every Fear and Hope we keep —    Awakens gently from its Sleep.
+Emily Dickinson,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a World behind the Door –
+Where Silence sound like Something more –
+Where Thoughts unspoken drift and bend –
+And Memories learn to Bloom again.
+It is a Space between the Days –
+A Quiet Realm of Shadowed Ways –
+Where every Fear and Hope we keep –
+Awaken gently from their Sleep."
+John Donne,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My love, 'tis pleasanter to thinkThis than to see some ugly thing,For though we find no beauty in blank,We find some in the mind that thinks.You are the sun which makes my heartA shining sphere, both it and you;The sunlight of your face does proveThis by its act, it generatesMore light than it receives from you.And though you absents do compelMe to love truth, yet truth will findGlory in you, as gold in ore.Who would not leave all else for more,Than all else put together is?"
+John Donne,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My love, your name becomes a song         That all my soul can join with, if I do nothing wrong;         If I keep still, and think not why, Love blooms in silence, never dies."
+John Donne,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world behind the door          Where silence sounds like something more,          Where thoughts unspoken drift and bend          And memories learn to bloom again.          It is a space between the days,          A quiet realm of shadowed ways,          Where every fear and hope we keep          Awakens gently from its sleep."
+John Donne,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world within the doors          Of my mind where silence sounds like something more          Than nothing at all does; where thoughts unspoken          Drift and bend, and memories learn to bloom again. It is a space between the days,          A quiet realm of shadowed ways,          Where every fear and hope we keep           Awakens gently from its sleep."
+Rae Armantrout,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My mind is busy—                         *—not mine!—                humming“La cucaracha.”If I close my eyes,I can almost forget(forget what?)The small rent in my sleeve—           *—not a sleeve!—                inflammation—            *—not inflation!—                around the ankle"
+Rae Armantrout,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My mind is thick with your name,   blooming there like a mute shrub. I hold the thought and close my eyes—     if only that cold-hearted habit wouldn’t interrupt. Love blooms in silence, never dies. But"
+Rae Armantrout,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There's a world behind the door   *(1)*There's a world behind the door   *(2)*There's a world behind the door   *(3)*There's a world behind the door   *(4)*There's a world behind the door   *(5)*There's a world behind the door   *(6)*There's a world behind the door   *(7)*There's a world behind the door   *(8)*There's a world behind the door   *(9)*There's a world behind the door   *(10)*There's a world behind the door   *(11)*There's a world behind the door   *(12)*There's a world behind the door   *(13)*There's a world behind the door   *(14)*There's a world behind the door   *(15)*There's a world behind the door   *(16)}*""In that space""* ""Over there""* ""Beyond the frame"""
+Rae Armantrout,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.",There’s a world behind the door   *(1)*There’s a world behind the door   *(2)*There’s a world behind the door   *(3)*There’s a world behind the door   *(4)*There’s a world behind the door   *(5)*There’s a world behind the door   *(6)*There’s a world behind the door   *(7)*There’s a world behind the door   *(8)*There’s a world behind the door   *(9)*There’s a world behind the door   *(10)*There’s a world behind the door   *(11)*There’s a world behind the door   *(12)*There’s a world behind the door   *(13)}There’s a world behind the door   *(14)*There’s a world behind the door   *(15)*There’s a world behind the door   *(16)}If I opened the door               *(17)}If I opened the door               *(18)}If I opened the door               *(19)}If I opened the door               *(20)}If I opened the door               *(21)}If I opened the door               *(22)}If I opened the door               *(23)}If I opened the door               *(24)}If I opened the door               *(25)}If I opened the door               *(26)}If
+Robert Frost,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My name keeps drifting through your silence,
+Softly, as if to find you kind.
+I wait for it to bloom in echoes—
+Love keeps blooming in your silent mind."
+Robert Frost,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","The snow falls lightly on our village square;
+No one is there to hear it fall,
+Except the house where you live, and me.
+Do you hear it? It falls for us.
+Familiar flakes of white and light,
+It drifts softly through your name and mine,
+An unending prayer for those who love.
+I hold the prayer and close my eyes.
+You hold the prayer and maybe close yours.
+Maybe we pray for each other so.
+Bloom, human snowflake, bloom for us."
+Robert Frost,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There’s a world hidden on the other side of that door
+Where the absence of sound is as telling as before,
+And the mind’s unvoiced thoughts seem to take shape and rise,
+Their odor filling all the air with perfume and spice.
+It is a place between what has been and is to come,
+A sanctuary of shadowy, undisturbed gloom,
+Where each secret fear and hope lies curled and still,
+Waiting for the dreamer to give them life and will."
+Robert Frost,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There’s a world that hides behind the door,
+Where the lack of sound seems to say more,
+Where our unspoken thoughts seem to sway,
+And memories learn to bloom anew.
+‘Tis a space between the living days;
+A place where nothing seems to stir—
+Or at least so we would have it be—
+But each unexpressed hope seems to gleam,
+Each unexpressed fear seems to flutter,
+And our memories seem to grow green."
+Sir Philip Sidney,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My Name doth like a sweetest song sound In mine ear, lovely in lovely me found;    No stranger note nor foreign harmony     Now mixes with my love’s true harmony.    It is mine own name which my heart doth find;    It sounds as a bell in my best humour kind;    Sure on that name I build my perfect stay;    Sure name can never change nor man destroy.    Thou name of my life, name of my name,    Thou name of my of thine own name,    That in thy name thou mayst be named of me,    Stella, O stay thou still that name to be."
+Sir Philip Sidney,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My Name doth like a sweetest song sound In mine ear, lovely in loving breeze; Or as fair day in month of May doth shine; Or as success in work of hand doth please. Or else like lightness in unweighted wing; Or like power in newfound victory; Or else like peace that brings me so sweet thing, In thy love thou dost myself to me. Thou art fairer than any morning show; Thou art richer than all earth can make; Or else thou art more mild than evening glow; Or else as high as heavnly heaven’s sake."
+Sir Philip Sidney,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world behind the doors,
+where the prince’s silent words
+like songs more beautiful than before
+make sense of all our sorrows.
+Every thought unspoken there
+blossoms in that quiet air;
+every memory takes root, grows green—
+a second life for us to see.
+It is a place between the years,
+a hidden world of shadows clear;
+there, every wish we hide within
+awakes and grows, grows and shines."
+Sir Philip Sidney,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world beneath the doors,
+Where silent words seem more than ours;
+Where thoughts unsaid do sweetly grow,
+And forgotten things begin to be.
+It is a place between the hours,
+A quiet realms of shaded powers,
+Where every wish that we will not show
+Awakes and grows, and grows, and goes."
+William Butler Yeats,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name goes slowly round my mind, A gentle whisper, kind and blind. I take the thought into my heart And think that love is always lending Start."
+William Butler Yeats,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name comes drifting to my mind, A gentle sound divinely designed; And when I think of you, my love, I close my eyes to avoid the proof That there is still a world outside my mind."
+William Butler Yeats,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a place beyond the door Where even silence seems to have a sound, And what we think but do not express Drifts like the smoke from an unguarded fire; It is a space between the days, A quieter realm than one can say, Where every fear and hope we bury Awakens gently from its sleep."
+William Butler Yeats,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world behind the door Where silence sounds like something more, Where thoughts unspoken drift and bend And memories learn to bloom again. It is a space between the days, A quiet realm of shadowed ways, Where every fear and hope we keep Awakens gently from its sleep."
+William Shakespeare,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name doth drift from mind to mind,
+Like a soft echo sweet and kind.
+I hold the thought and close mine eyes
+And therein love doth bloom and rise."
+William Shakespeare,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name doth softly drift through mine own mind,    Like dainty music ‘twixt sweet notes interwoven; I hold the thought, and close my eyes—     Love blooms in silence, never dies."
+William Shakespeare,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","(Sleep no more)
+That is a place where I would go,
+To find my heart’s true home there—
+And there are things that I would know:
+How shadows can be more than shows,
+What memory is beyond our woes,
+And what unspoken thoughts may grow
+In the small hours when the clocks go
+Backward and forward, side by side.
+(Time flies)
+O, for a draught of vintage that hath been
+Too long i’ the tooth! and marred with many a slur
+Of surfeit and sleeplessness; my mirth is turned
+To stone: O, for an antidote to teach me how
+To laugh and be merry: and what are all your pains,
+Save the sting of love? and what is love, save pain?
+And what are all your joys, but such as pass
+Between a thought and its expression?—heav’n knows"
+William Shakespeare,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world behind the door,     Where silence sounds like something more;       Here thoughts unspoken drift and bend,       And memories learn to bloom again. 'Tis a space between the days,     A quiet realm of shadowed ways,     Where every fear and hope we keep     Awakens gently from its sleep."
+William Wordsworth,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name doth softly drift in mind, A gentle whisper, kind and kind; I hold the thought, and close mine eyes— Love blooms in silence, ne'er shall die."
+William Wordsworth,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","Your name drifts like a willow-wisp   Over the glassy stream that flows; Or like a lark's sweetest note   In happiest solitude thrown. My heart is in the heath and bloom,   The mossy stone, and crystal brook; And there your name drifts to and fro   As freely as the breath I breathe."
+William Wordsworth,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world behind that door Where hush seems almost to be talking; Where thoughts that never were expressed Take up their home and learn to brood: It is a space between the days, A quiet realm of shadowy ways, Where every fear that we have hidden Becomes a timid flower, and blooms."
+William Wordsworth,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There is a world behind that door—      A still world, where the echoing foot      Wakes sensation that was long in tuto'          Of sleep; where thoughts that were too bold      For daily life are bred and hatched      And gather round the light of thought      As moths about a candle-flame;      Where memories, broken on the rock      Of time, learn to bloom again,      Like flowers that have learned to spring      From dead roots in a deep earth's spring."
+Yusef Komunyakaa,short,0.6,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My eyes half-closed, I let her name    slip from my lips like a wish or curse. I can almost    see her standing there—the way one    imagines an angel might stand. My eyes    half-closed, I let her name    slip from my lips like a wish or curse. I can almost    see her standing there—the way one    imagines a devil might stand. But I'm getting ahead of myself. First, I must say her name sounds beautiful coming from another's lips. Yet, when I think of her, I sometimes wonder if she truly exists, or if I dreamed her up to soothe my loneliness. Maybe that's why I always say her name out loud, as if speaking it aloud will make it true."
+Yusef Komunyakaa,short,0.8,"Your name drifts softly through my mind,
+A quiet echo warm and kind.
+I hold the thought and close my eyes—
+Love blooms in silence, never dies.","My eyes half-closed, I let her name    slip from my lips like a wish. I imagine    it floating out there among stars    & everything else that’s alive,    searching for someone who might    love her. I hold the thought & close    my eyes—love blooms in silence,       always. But I can’t keep it there    longer than a heartbeat or two;     the world starts pushing its way    back into my head, reminding me    of all the bad things that happen,     the silent pleas that go unanswered."
+Yusef Komunyakaa,long,0.6,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There’s a city behind the lock
+where sirens sound like something more,
+where thoughts unmade mist up above
+& broken hearts breathe life back to swan song.
+It’s a space between the nights,
+a quiet realm of faded ways,
+where every dream unreamed awakes
+& emptiness echoes beyond brick & iron.
+There’s a world behind the keyhole
+where silence sounds like something lost,
+where tap roots unknot beneath our feet
+& empty rooms learn to bloom again.
+It’s a place between the moments
+made of shadowed streets & turns,
+where every Fear & Hope we kept
+awakes gently from its iron cage."
+Yusef Komunyakaa,long,0.8,"There is a world behind the door
+Where silence sounds like something more,
+Where thoughts unspoken drift and bend
+And memories learn to bloom again.
+It is a space between the days,
+A quiet realm of shadowed ways,
+Where every fear and hope we keep
+Awakens gently from its sleep.","There's a city behind the window,   *(where) silence sounds like something more;   (there's) a space between the nights,   (a quiet realm) of shadowed ways.   Every Fear and Hope we keep   (awakens gently) from its sleep.   The mind uncoils, (more than) merely thinking,   (it's) a (beautiful) place between the seasons.   In this (beautiful) space between the cities,   (silence) sounds like something less."
